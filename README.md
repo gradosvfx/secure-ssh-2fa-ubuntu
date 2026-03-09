@@ -1,5 +1,4 @@
-# secure-ssh-2fa-ubuntu
-**Secure SSH with 2FA (PAM + Google Authenticator) – Ubuntu Server**
+# Secure SSH with 2FA (PAM + Google Authenticator) – Ubuntu Server
 
 ## 📌 Descripción:
 Configuración de acceso seguro por SSH en Ubuntu Server usando autenticación en dos factores (2FA) con PAM y TOTP (Google Authenticator).  
@@ -41,7 +40,8 @@ Ajuste de los parámetros necesarios para permitir autenticación con contraseñ
 
 5. Reinicio del servicio SSH
 Aplicación de cambios con sudo systemctl restart ssh
-![Estado del servicio SSH](images/ssh-status.png)
+
+![Estado del servicio SSH](images/ssh-status.PNG)
 
 7. Comprobación del acceso con 2FA  
 Se realizó una prueba de conexión por SSH desde otra terminal para verificar el funcionamiento del doble factor.
@@ -49,7 +49,7 @@ Se realizó una prueba de conexión por SSH desde otra terminal para verificar e
 ``bash
 ssh usuario@ip-del-servidor
 
-![Conexión SSH con 2FA](images/ssh-login.png)
+![Conexión SSH con 2FA](images/ssh-login.PNG)
 
 ## 🎯 Resultado esperado:
 1. petición de contraseña

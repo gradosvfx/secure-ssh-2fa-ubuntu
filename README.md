@@ -41,12 +41,15 @@ Ajuste de los parámetros necesarios para permitir autenticación con contraseñ
 
 5. Reinicio del servicio SSH
 Aplicación de cambios con sudo systemctl restart ssh
+![Estado del servicio SSH](images/ssh-status.png)
 
-6. Comprobación del acceso con 2FA  
+7. Comprobación del acceso con 2FA  
 Se realizó una prueba de conexión por SSH desde otra terminal para verificar el funcionamiento del doble factor.
 
 ``bash
 ssh usuario@ip-del-servidor
+
+![Conexión SSH con 2FA](images/ssh-login.png)
 
 ## 🎯 Resultado esperado:
 1. petición de contraseña
